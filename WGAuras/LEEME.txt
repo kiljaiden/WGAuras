@@ -1,0 +1,129 @@
+WarGames Auras (WG Auras) 5.1.1 - Comunidad Wargames
+====================================================
+
+Novedades de la 5.1.0
+  Ventana nueva con cuatro temas ilustrados: Ciudadela helada, Sala del trono, Arcano
+  moderno y Forja del dragón. Se cambian con los medallones de abajo a la izquierda.
+  Todas las plantillas y herramientas en un solo sitio, con buscador (botón Plantillas).
+  Cambiar el tamaño en pantalla: elige un aura y tira de los ocho puntos del recuadro.
+    Mayús conserva la proporción, la rueda agranda o reduce y las flechas la mueven.
+  Simulador (icono del reloj): mueve el tiempo, las cargas y el estado sin combatir.
+  Estilos de un clic, también para todas las auras de un grupo a la vez.
+  Plantillas «Ahora mismo»: con lo que llevas puesto o tienes recargando.
+  Mis plantillas: guarda cualquier aura o grupo con clic derecho.
+  Alinear, repartir e igualar tamaño de varias auras (Ctrl+clic y clic derecho).
+  Menú del clic derecho corto, por apartados y con páginas.
+  Condiciones con grupos Y / O. La lista también busca por nombre de hechizo.
+  La letra de los títulos es Cinzel (licencia libre OFL, en Media\Letras).
+
+Instalación
+  Copia las carpetas WGAuras y WGAuras_Paquetes dentro de World of Warcraft\Interface\AddOns\
+  (WGAuras_Paquetes es opcional: el launcher de Wargames la llena con auras listas).
+  Cada zip es para una versión del cliente (2.4.3, 3.3.5, 4.3.4, 5.4.8 o 7.3.5).
+  Tus auras de versiones anteriores siguen funcionando.
+
+Comandos
+  /wga             abre la ventana (también el botón del minimapa)
+  /wga unlock      muestra todas las auras para moverlas con el ratón
+  /wga lock        las fija
+  /wga grid        muestra u oculta una cuadrícula para alinear
+  /wga perfil      mide cuánto tiempo gasta cada aura (otra vez para ver el resultado)
+  /wga link Nombre pone el enlace del aura en el chat
+  /wga minimap     muestra u oculta el botón del minimapa
+  /wga reset       centra la ventana de opciones
+  /wga idioma es   interfaz en español (/wga idioma en para inglés)
+  /wga crea frase  crea un aura con una frase, p. ej. /wga crea falta Intelecto Arcano
+  /wga asistente, avisos, ensayo, grabador, doctor, biblioteca, disposiciones,
+       perfiles, paquetes   abren cada herramienta Wargames
+  /wga transmision oculta o muestra los nombres de jugadores en tus auras
+  /wga imanes      enciende o apaga los imanes al mover auras
+
+En la lista de auras
+  Arrastra un aura sobre un grupo para meterla; suéltala entre filas para reordenar.
+  Ctrl+clic o Mayús+clic eligen varias auras a la vez (clic derecho: acciones en grupo).
+  Mayús+clic con el chat abierto pone el enlace del aura en el chat.
+  Clic derecho: mover, agrupar, duplicar, copiar y pegar ajustes, convertir a otro
+  tipo, deshacer, enlazar en el chat, exportar o borrar.
+  Lo que borras va a la Papelera (últimas 30) y se puede recuperar.
+
+Novedades de la 5.0.0
+  Código de las auras en un entorno aparte: no puede mandar correo, gastar oro, borrar
+  objetos, tocar la hermandad ni ejecutar macros.
+  Salud, poder, lanzamiento, amenaza y unidad sirven para grupo, banda, jefes, arena y
+  placas, con una copia por unidad, y con filtros de nombre, marca, rol, clase y PNJ.
+  Lua propio: CLEU:SUBEVENTO, UNIT_X:unidad, TRIGGER:n, FRAME_UPDATE, STATUS,
+  allstates:Update/Get/Remove y las ayudas WA_ más usadas.
+  Importador de WeakAuras rehecho: carga completa, condiciones enlazadas y sobre cada
+  texto o elemento, formatos de texto, barras, grupos en cuadrícula y fondos.
+  Colección propia: 54 formas, 12 barras y 20 sonidos.
+  Nuevo: «¿Por qué no se ve?» (clic derecho en un aura), traer de golpe las auras de
+  WeakAuras y Pathwatch, copias de seguridad diarias, cambiar medios que faltan y
+  ahorro automático con pocos FPS (todo en la galería).
+
+Qué trae
+  Visualizaciones: icono, barra (marcas, degradado, chispa), texto, textura,
+  anillo o textura de progreso, modelo 3D, animación por cuadros, grupo y grupo
+  dinámico (fila, columna, cuadrícula, círculo o posición con Lua; orden por
+  tiempo, nombre o Lua; movimiento animado).
+  Anclajes: pantalla, otra aura, marco por nombre, marcos de unidad (Blizzard,
+  ElvUI, SUF...), placas de nombre (una copia por unidad) y cursor.
+  Activadores: aura (lanzador, robables, alcance, números del texto de ayuda,
+  grupo inteligente), reutilización, salud, poder, estado, varios estados a la
+  vez, forma, registro de combate, lanzamiento, golpes, tiempo global, tótem,
+  runas por tipo, combo, amenaza, objetos, objetos equipados, ranura de equipo,
+  alcance, unidad, hechizo/talento/glifo conocido, estadísticas, alertas de
+  hechizo, chat, temporizadores de jefe (Centinela Boss Mods, DBM, BigWigs),
+  avisos de Centinela y otros (experiencia, oro, encuentro...). Lua propio.
+  Condiciones con varias comprobaciones (Y/O) y variables propias; cambian
+  colores, brillo, opacidad, texto, tamaño de letra, posición, tamaño, escala,
+  o ejecutan Lua, sonido o mensaje.
+  Animaciones con suavizado, duración relativa al aura o Lua propio.
+  Acciones: mensaje, sonido (con canal y repetición), brillo en otro marco o
+  botón de acción, Lua.
+  Carga: clase, rama, rol, raza, facción, dificultad, tamaño del grupo,
+  encuentro, talento, glifo, zona, nivel, personaje...
+  Opciones de autor: el creador del aura deja controles para personalizarla.
+  Compartir: texto !WGA2!, enlace en el chat y actualizar un aura ya importada
+  conservando su posición y tus opciones.
+  Importar: textos propios (!WGA2!) y de WeakAuras (!WA:2! y !).
+
+Novedades de la 4.1 (todo lo que faltaba de WeakAuras)
+  Activadores: reputación, GTFO, reutilización lista o cargas cambiadas, clase y
+  especialización, encantamiento de arma, hechizo lanzado, entrar o salir de
+  combate y de un encuentro, conjunto de equipo, ubicación, control perdido,
+  alcance en metros, tus perjuicios en varios objetivos y beneficios con
+  perjuicios juntos. Talento JcJ (7.3.5) y ID de encuentro en Carga.
+  Región vacía y nuevos elementos extra: animación por cuadros, barra y anillo de
+  progreso. Opciones de autor con selección múltiple, grupos y listas de entradas.
+  Anclaje con Lua. Orden "primero las elegidas". Textos por activador (%2.t) y
+  campos propios (%campo). aura_env.saved se guarda entre sesiones.
+  Importar de WeakAuras: también textos muy antiguos (sin "!"), animaciones
+  propias, talentos, glifos, objetos, encuentro, anclajes y crecimiento con Lua.
+  Exportar para WeakAuras: condiciones, activadores, elementos, carga, opciones
+  de autor y animaciones.
+
+Novedades de la 4.0
+  Motor por eventos: cada aura se revisa solo cuando cambia algo que la afecta.
+  Botones "+ Agregar" para más textos, brillos, bordes, marcas, texturas, modelos
+  y fondo en cada aura. Tamaño de icono, sombra y contorno de letra.
+  Plantillas por clase y especialización con una lista propia para cada versión
+  del juego (solo aparecen las clases, especializaciones y hechizos que existen).
+  Editor de código con números de línea, ordenar, revisar y fragmentos.
+  Rehacer, búsqueda en las opciones, galería de texturas, exportar para WeakAuras.
+  Herramientas Wargames (en la galería y en el clic derecho de cada aura):
+    Asistente en español, avisos de Centinela a aura en un clic, ensayo de
+    encuentro, grabador de pelea, doctor de auras, biblioteca de la hermandad,
+    paquete de banda (cada jugador acepta), reutilizaciones de compañeros,
+    disposiciones por situación, perfiles por personaje y especialización, imanes,
+    preparar para otra versión, estadísticas, historial de versiones, voces en
+    español de Centinela, modo transmisión y paquetes del launcher.
+
+Centinela
+  Con Centinela Boss Mods cargado, el activador "Temporizador de jefe" lee sus
+  barras, sus avisos y el inicio y fin de cada encuentro. Sus voces en español
+  (Alex, Camila, Gonzalo, Elena) aparecen en la lista de sonidos. Otros addons pueden
+  usar WGAuras.BossTimerStart(id, texto, segundos, icono) y BossTimerStop(id).
+
+Opcional
+  AwesomeWotlk (3.3.5) o AwesomeTBC (2.4.3): agregan unidades de placas de nombre.
+  LibSharedMedia (de otro addon): sus fuentes, barras y sonidos aparecen en las listas.

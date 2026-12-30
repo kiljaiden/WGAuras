@@ -1,0 +1,47 @@
+## Interface: 30300
+## Title: WarGames |cff3fa0ffAuras|r
+## Notes: Auras, cooldowns, bars and alerts. Imports WeakAuras strings. Type /wga.
+## Notes-esES: Auras, reutilizaciones, barras y alertas. Importa textos de WeakAuras. Escribe /wga.
+## Notes-esMX: Auras, reutilizaciones, barras y alertas. Importa textos de WeakAuras. Escribe /wga.
+## Author: Kiljaiden - Comunidad Wargames
+## Version: 5.1.1
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## X-Client: 3.3.5 (WotLK)
+## SavedVariables: WGAurasDB
+## OptionalDeps: LibStub, LibSharedMedia-3.0, SharedMedia, JaidenPlus, Pathwatch Media, WeakAuras, Pathwatch
+
+Locales.lua
+Locale_en.lua
+Compat.lua
+Core.lua
+Medios.lua
+MediosJaiden.lua
+Serializer.lua
+WAImport.lua
+ExportWA.lua
+Seguro.lua
+Triggers.lua
+Triggers2.lua
+Triggers3.lua
+Engine.lua
+Triggers4.lua
+Triggers5.lua
+Regions.lua
+Subregions.lua
+Templates.lua
+ClassTemplates.lua
+Mejoras.lua
+UI\Skin.lua
+UI\CodeTools.lua
+UI\Form.lua
+UI\Options.lua
+UI\Main.lua
+UI\Galeria.lua
+UI\Editor.lua
+UI\Picker.lua
+Share.lua
+Novedades.lua
+Extras.lua
+UI\Herramientas.lua
+UI\Letra.lua
+UI\Letra_WGA.lua

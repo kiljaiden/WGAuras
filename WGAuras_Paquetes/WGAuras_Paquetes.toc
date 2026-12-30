@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: WarGames |cff3fa0ffAuras|r - Paquetes
+## Notes: Auras listas del launcher de Wargames para WG Auras.
+## Author: Kiljaiden - Comunidad Wargames
+## Version: 5.0.0
+## Dependencies: WGAuras
+## LoadOnDemand: 0
+
+Paquetes.lua
